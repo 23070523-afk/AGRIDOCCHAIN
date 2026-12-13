@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgriDocChain · Hệ thống Quản lý Vận đơn Điện tử eBL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main id="app"></main>
+<template id="login">
+  <div class="login-shell">
+    <section class="login-brand" aria-label="AgriDocChain Maritime Platform">
+      <div class="login-brand-top">
+        <div class="brand-lockup">
+          <svg class="brand-svg" width="42" height="42" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="40" height="40" rx="10" fill="#14263B" stroke="#EAC781" stroke-width="1.8"/>
+            <path d="M22 9L11.5 30H16.2L18.4 25.2H25.6L27.8 30H32.5L22 9ZM19.9 21.6L22 16.8L24.1 21.6H19.9Z" fill="#EAC781"/>
+            <path d="M8.5 33.5C11.2 31.8 13.8 31.8 16.5 33.5C19.2 35.2 21.8 35.2 24.5 33.5C27.2 31.8 29.8 31.8 32.5 33.5C33.8 34.3 34.8 34.5 35.8 34.4" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <div class="brand-name">AgriDocChain</div>
+            <div class="brand-sub">Negotiable eBL · Trade Finance</div>
+          </div>
+        </div>
+        <span class="network-pill-dark">Ethereum Sepolia · IPFS · SHA-256</span>
+      </div>
+
+      <div class="login-visual" aria-hidden="true">
+        <svg class="login-ship-illustration" viewBox="0 0 480 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="24" y="20" width="210" height="150" rx="14" fill="#1B324D" stroke="#EAC781" stroke-opacity="0.35" stroke-width="1.5"/>
+          <text x="42" y="48" fill="#EAC781" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">ELECTRONIC BILL OF LADING</text>
+          <text x="42" y="76" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="20" font-weight="700">Hạt điều · VN → IT</text>
+          <line x1="42" y1="92" x2="214" y2="92" stroke="#334E6E" stroke-width="1"/>
+          <text x="42" y="114" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Cảng xếp: Cát Lái</text>
+          <text x="42" y="132" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Cảng dỡ: Genoa / Naples</text>
+          <rect x="42" y="144" width="108" height="16" rx="4" fill="#176E60"/>
+          <text x="51" y="155" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="9.5" font-weight="600">SHA-256 VERIFIED</text>
+
+          <g transform="translate(135, 95)">
+            <rect x="195" y="25" width="38" height="48" rx="3" fill="#E2E8F0"/>
+            <rect x="200" y="31" width="28" height="7" rx="1.5" fill="#14263B"/>
+            <rect x="210" y="13" width="8" height="12" rx="1.5" fill="#EAC781"/>
+            <rect x="65" y="54" width="34" height="18" rx="2" fill="#EAC781"/>
+            <rect x="101" y="54" width="34" height="18" rx="2" fill="#2A8C7D"/>
+            <rect x="137" y="54" width="34" height="18" rx="2" fill="#3B6E9C"/>
+            <rect x="173" y="54" width="20" height="18" rx="2" fill="#EAC781"/>
+            <rect x="84" y="34" width="34" height="18" rx="2" fill="#3B6E9C"/>
+            <rect x="120" y="34" width="34" height="18" rx="2" fill="#EAC781"/>
+            <rect x="156" y="34" width="34" height="18" rx="2" fill="#176E60"/>
+            <path d="M25 74H275L258 106H48L25 74Z" fill="#0E1C2D" stroke="#EAC781" stroke-opacity="0.6" stroke-width="1.5"/>
+            <path d="M35 83H266" stroke="#EAC781" stroke-width="1.8" stroke-opacity="0.7"/>
+            <path d="M5 112C25 104 45 104 65 112C85 120 105 120 125 112C145 104 165 104 185 112C205 120 225 120 245 112C265 104 285 104 305 112" stroke="#4FD1C5" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="login-brand-copy">
+        <div class="login-eyebrow">NỀN TẢNG VẬN ĐƠN ĐIỆN TỬ NÔNG SẢN VIỆT NAM</div>
+        <h1>Quản lý vòng đời vận đơn điện tử minh bạch và chống giả mạo.</h1>
+        <p>Lưu trữ mã hóa trên IPFS, đối chiếu toàn vẹn SHA-256 và chuyển giao quyền kiểm soát duy nhất qua Smart Contract Ethereum Sepolia.</p>
+        <div class="login-pillars">
+          <span>Chống thất lạc chứng từ</span>
+          <span>Kiểm soát quyền sở hữu</span>
+          <span>Truy vết On-chain</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="login-form-panel" aria-labelledby="login-title">
+      <div class="login-card">
+        <div class="login-card-head">
+          <h2 id="login-title">Đăng nhập hệ thống</h2>
+          <p>Chọn vai trò tham gia chuỗi cung ứng hoặc nhập thông tin tài khoản doanh nghiệp.</p>
+        </div>
+        <form id="login-form" class="login-form">
+          <label class="field-label">
+            <span>Email doanh nghiệp</span>
+            <input class="input" name="email" type="email" autocomplete="username" placeholder="name@agridoc.demo" required>
+          </label>
+          <label class="field-label">
+            <span>Mật khẩu</span>
+            <span class="password-wrap">
+              <input class="input" name="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required>
+              <button type="button" class="reveal-btn" aria-label="Hiện mật khẩu">Hiện</button>
+            </span>
+          </label>
+          <button class="btn btn-primary btn-lg" type="submit">Đăng nhập vào không gian làm việc</button>
+          <p class="form-error" role="status"></p>
+        </form>
+
+        <div class="demo-box">
+          <div class="demo-box-head">
+            <h3>Tài khoản Demo (3 Vai trò)</h3>
+            <span class="muted">Nhấn để điền nhanh thông tin đăng nhập</span>
+          </div>
+          <div id="demo-roles" class="demo-role-grid"></div>
+        </div>
+
+        <footer class="login-footer">
+          <span>AgriDocChain · Topic 12: Blockchain-based Document Storage Systems</span>
+        </footer>
+      </div>
+    </section>
+  </div>
+</template>
+</body>
+</html>
